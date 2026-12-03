@@ -1,40 +1,37 @@
-[tool.poetry]
-authors = [
-  "Ramil Abdurakhmanov <ramsmart@mail.ru>",
-]
-classifiers = [
-  "Topic :: Games/Entertainment",
-  "Environment :: Console",
-  "Programming Language :: Python :: 3.8",
-  "Operating System :: POSIX :: Linux",
-  "Operating System :: Microsoft :: Windows",
-  "Natural Language :: English",
-  "License :: OSI Approved :: GNU General Public License v3 (GPLv3)",
-]
-description = "This is the first training project from the Python-developer profession on Hexlet.io."
-license = "GPL-3.0-only"
-name = "hexlet_code"
-packages = [
-  {include = "brain_games"},
-]
-repository = "https://github.com/ramilabd/python-project-lvl1"
+[project]
+name = "hexlet-code"
 version = "1.0.0"
+description = "Five console math games. Hexlet training project."
+authors = [{name = "Ramil Abdurakhmanov"}]
+readme = "README.md"
+license = "GPL-3.0-only"
+requires-python = ">=3.10"
+dependencies = ["prompt (>=0.4.1,<0.5.0)"]
 
-[tool.poetry.scripts]
-brain-calc = "brain_games.scripts.brain_calc:main"
-brain-even = "brain_games.scripts.brain_even:main"
+[project.urls]
+repository = "https://github.com/ramilabd/python-project-lvl1"
+
+[project.scripts]
 brain-games = "brain_games.scripts.brain_games:main"
+brain-even = "brain_games.scripts.brain_even:main"
+brain-calc = "brain_games.scripts.brain_calc:main"
 brain-gcd = "brain_games.scripts.brain_gcd:main"
-brain-prime = "brain_games.scripts.brain_prime:main"
 brain-progression = "brain_games.scripts.brain_progression:main"
+brain-prime = "brain_games.scripts.brain_prime:main"
 
-[tool.poetry.dependencies]
-prompt = "^0.4.1"
-python = "^3.8"
+[tool.poetry]
+packages = [{include = "brain_games"}]
 
-[tool.poetry.dev-dependencies]
-wemake-python-styleguide = "^0.14.1"
+[tool.poetry.group.dev.dependencies]
+pytest = "*"
+ruff = "*"
+
+[tool.ruff]
+line-length = 80
+
+[tool.ruff.lint]
+select = ["E", "F", "W", "I"]
 
 [build-system]
+requires = ["poetry-core>=2.0.0"]
 build-backend = "poetry.core.masonry.api"
-requires = ["poetry-core>=1.0.0"]
