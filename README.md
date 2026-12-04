@@ -1,11 +1,7 @@
 # Brain Games
 
 [![Actions Status](https://github.com/ramilabd/python-project-lvl1/workflows/hexlet-check/badge.svg)](https://github.com/ramilabd/python-project-lvl1/actions)
-[![Maintainability](https://api.codeclimate.com/v1/badges/e9b5eff043ebd208327d/maintainability)](https://codeclimate.com/github/ramilabd/python-project-lvl1/maintainability)
-[![Build Status](https://travis-ci.com/ramilabd/python-project-lvl1.svg?branch=main)](https://travis-ci.com/ramilabd/python-project-lvl1)
-[![time tracker](https://wakatime.com/badge/github/ramilabd/python-project-lvl1.svg)](https://wakatime.com/badge/github/ramilabd/python-project-lvl1)
-[![wemake-python-styleguide](https://img.shields.io/badge/style-wemake-000000.svg)](https://github.com/wemake-services/wemake-python-styleguide)
-![Python CI](https://github.com/ramilabd/python-project-lvl1/workflows/Python%20CI/badge.svg)
+[![Python CI](https://github.com/ramilabd/python-project-lvl1/actions/workflows/python-ci.yml/badge.svg)](https://github.com/ramilabd/python-project-lvl1/actions/workflows/python-ci.yml)
 
 ---
 
@@ -15,27 +11,39 @@ This is the first training project from the Python-developer profession on [Hexl
 
 This package contains five simple math games.
 
-1. Check the number of parity `brain-even`
+1. Parity check `brain-even`
 1. Calculator `brain-calc`
 1. Greatest common divisor of a number `brain-gcd`
 1. Arithmetic progression `brain-progression`
-1. Is a Prime number `brain-prime`
+1. Prime number check `brain-prime`
 
 ## Requirements
 
-- Interpreter [Python](https://www.python.org/) (version 3.8 and higher)
-- The Python package manager [pip](https://pip.pypa.io/en/stable/)
-
-## Dependences
-
-- Library for prompting input on the command line [prompt](https://pypi.org/project/prompt/)
+- [Python](https://www.python.org/) 3.10 or higher
+- [Poetry](https://python-poetry.org/) 2.0 or higher
 
 ## Installation
 
+```bash
+git clone https://github.com/ramilabd/python-project-lvl1.git
+cd python-project-lvl1
+make install
+poetry run brain-even
 ```
-python3 -m pip install --user -i https://test.pypi.org/simple/ ramilabd_brain_games
---extra-index-url https://pypi.org/simple prompt
+
+## Development
+
+```bash
+make lint   # ruff
+make test   # pytest
+make check  # config check, linter and tests
 ```
+
+## What I practiced
+
+- Python package structure and console entry points
+- A shared game engine used by five game modules
+- Tests with pytest, linting with ruff, CI with GitHub Actions
 
 [![asciicast](https://asciinema.org/a/367688.svg)](https://asciinema.org/a/367688)
 
@@ -63,7 +71,7 @@ python3 -m pip install --user -i https://test.pypi.org/simple/ ramilabd_brain_ga
 
 ## Author
 
-Ramil Aburakhmanov
+Ramil Abdurakhmanov
 
 - [Hexlet account](https://ru.hexlet.io/u/ramilabd)
-- [LinkedIn](https://www.linkedin.com/in/%D1%80%D0%B0%D0%BC%D0%B8%D0%BB%D1%8C-%D0%B0%D0%B1%D0%B4%D1%83%D1%80%D0%B0%D1%85%D0%BC%D0%B0%D0%BD%D0%BE%D0%B2-510793b4/)
+- [LinkedIn](https://www.linkedin.com/in/ramil-abdurakhmanov-069262454)
