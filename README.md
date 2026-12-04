@@ -45,29 +45,13 @@ make check  # config check, linter and tests
 - A shared game engine used by five game modules
 - Tests with pytest, linting with ruff, CI with GitHub Actions
 
-[![asciicast](https://asciinema.org/a/367688.svg)](https://asciinema.org/a/367688)
-
 ## Usage
 
-### Brain Even
-
-[![asciicast](https://asciinema.org/a/369062.svg)](https://asciinema.org/a/369062)
-
-### Brain Calc
-
-[![asciicast](https://asciinema.org/a/369440.svg)](https://asciinema.org/a/369440)
-
-### Brain Gcd
-
-[![asciicast](https://asciinema.org/a/370989.svg)](https://asciinema.org/a/370989)
-
-### Brain Progression
-
-[![asciicast](https://asciinema.org/a/370993.svg)](https://asciinema.org/a/370993)
-
-### Brain Prime
-
-[![asciicast](https://asciinema.org/a/370995.svg)](https://asciinema.org/a/370995)
+- [Brain Even](https://asciinema.org/a/369062)
+- [Brain Calc](https://asciinema.org/a/369440)
+- [Brain Gcd](https://asciinema.org/a/370989)
+- [Brain Progression](https://asciinema.org/a/370993)
+- [Brain Prime](https://asciinema.org/a/370995)
 
 ## Author
 
