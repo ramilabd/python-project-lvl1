@@ -16,7 +16,7 @@ def get_task_and_solution():
     Returns:
         tuple: (int, str)
     """
-    task = randint(1, 101)
+    task = randint(1, 100)
     correct_answer = 'yes' if is_prime(task) else 'no'
 
     return task, correct_answer
@@ -32,12 +32,12 @@ def is_prime(number):
     Returns:
         bool
     """
-    if (number < 2):
+    if number < 2:
         return False
 
     divider = 2
 
-    while divider <= number / 2:
+    while divider <= number ** 0.5:
         if number % divider == 0:
             return False
         divider += 1
